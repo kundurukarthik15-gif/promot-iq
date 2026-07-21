@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local databases
+backend/*.db
+backend/sql_app.db
+*.sqlite3
+
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Temporary and log files
+backend/temp/
+backend/static/uploads/
+backend/error_log.txt
+temp/
+*.log
+
+# Build outputs
+frontend/dist/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+push_to_github.bat

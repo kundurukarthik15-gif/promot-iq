@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, html.text-size-normal {
+    font-size: 17px;
+  }
+  @media (min-width: 1024px) {
+    html, html.text-size-normal {
+      font-size: 18px;
+    }
+  }
+
+  html.text-size-large {
+    font-size: 19px;
+  }
+  @media (min-width: 1024px) {
+    html.text-size-large {
+      font-size: 20px;
+    }
+  }
+
+  html.text-size-xl {
+    font-size: 21px;
+  }
+  @media (min-width: 1024px) {
+    html.text-size-xl {
+      font-size: 22px;
+    }
+  }
+
+  body {
+    @apply font-sans;
+  }
+}
+
+/* Glassmorphism design primitives */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.dark .glass-panel {
+  background: rgba(17, 24, 39, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.dark .glass-card {
+  background: rgba(17, 24, 39, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(31, 41, 55, 0.6);
+}
+
+/* Glowing Accent Ring Utilities */
+.glowing-indigo {
+  box-shadow: 0 0 20px -3px rgba(99, 102, 241, 0.25);
+}
+.glowing-emerald {
+  box-shadow: 0 0 20px -3px rgba(16, 185, 129, 0.25);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #374151;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
+
+/* Keyframes animations triggers */
+.animate-fade {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+/* Custom dashboard grid animations background card */
+.dots-pattern {
+  background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+.dark .dots-pattern {
+  background-image: radial-gradient(#1f2937 1px, transparent 1px);
+  background-size: 16px 16px;
+}
